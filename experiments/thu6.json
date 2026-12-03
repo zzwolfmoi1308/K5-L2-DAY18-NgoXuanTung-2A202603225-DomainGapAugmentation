@@ -1,0 +1,23 @@
+{
+  "note": "Giữ cấu hình thu4, mở khóa toàn bộ backbone (freeze 0), tăng imgsz lên 640 và 800 iterations để phát hiện vật nhỏ tốt hơn.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}
